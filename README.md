@@ -5,7 +5,7 @@ SPDX-License-Identifier: MIT
 
 # FreeRTOS Timeline Scheduler
 
-QEMU Cortex-M3 demo for the **Group 2 timeline scheduler**.
+QEMU Cortex-M3 demo
 
 The project provides a deterministic timeline-based scheduling layer for
 FreeRTOS applications. Tasks are configured through a static timeline, released
@@ -32,7 +32,7 @@ examples/             Demo configuration, UART, startup, linker script
 FreeRTOS-Kernel/      Minimal FreeRTOS subset used by the Makefile
 ```
 
-The project keeps the original Group 2 layout. QEMU support files are inside the
+QEMU support files are inside the
 existing `examples/` directory.
 
 ## Requirements
